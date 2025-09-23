@@ -14,4 +14,8 @@ function soma3(n1,n2,n3){
     return n1+n2+n3
 }
 
+function idadeEm*****(n){
+    return n*365
+}
+
 alert(saudacao());
