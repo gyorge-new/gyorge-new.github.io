@@ -48,11 +48,6 @@ const playlists = {
         "Fighters_Game.mp3": "Magnific.com",
         "joyful-rhythm-walk-funk.mp3": "pixabay.com: lightbeatsmusic",
     },
-    "Meme shit": {
-        "***** e seus carros.mp3": "Origem? <s>Odio ao *****</s> Er... Inspiração",
-        "***** envenenado.mp3": "Origem? PH",
-        "***** e seus carros - alpha.mp3": "Origem? Ideia maluca"
-    },
 }
 
 
