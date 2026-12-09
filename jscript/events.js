@@ -45,7 +45,24 @@ gridDiscover.addEventListener("mouseover", (event) => {
     iframeGeral.src = iframeLink
 })
 
+gridProjects.addEventListener("mouseover", (event) => {
+    const item = event.target.closest(".pag")
+    if (!item || !gridDiscover.contains(item)) return
+    const iframeLink = item.querySelector("iframe").src
+    iframeGeral.src = iframeLink
+})
+
 gridDiscover.addEventListener("click", (event) => {
+    const item = event.target.closest(".pag")
+    if (!item || !gridDiscover.contains(item)) return
+    const iframeLink = item.querySelector("iframe").src
+    iframeGeral.src = iframeLink
+    iframe.addEventListener("load", () => {
+        window.location.hash = item.id+".pag"
+    }, { once: true });
+})
+
+gridProjects.addEventListener("click", (event) => {
     const item = event.target.closest(".pag")
     if (!item || !gridDiscover.contains(item)) return
     const iframeLink = item.querySelector("iframe").src
