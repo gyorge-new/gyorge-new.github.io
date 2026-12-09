@@ -82,7 +82,7 @@ body{
 /* Páginas */
 /**********************/
 
-#paglist{
+.viewer{
   margin-top: 5vh;
   font-weight: 300;
   font-size: larger;
@@ -90,7 +90,7 @@ body{
   font-weight: bold;
 }
 
-#paglist grid{
+.viewer grid{
   margin: 2vw;
   display: grid;
   justify-content: center;
@@ -98,7 +98,7 @@ body{
   gap: 2vw;
 }
 
-#paglist .pag{
+.viewer .pag{
   aspect-ratio: 16/10;
   font-size: large;
   display: flex;
@@ -107,20 +107,26 @@ body{
   text-align: center;
 }
 
-#paglist .pag:hover{
+.viewer .pag:hover{
   transform: scale(1.1);
 }
 
-#paglist .pag p{
+.viewer .pag p{
   font-size: medium;
   font-weight: 390;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.5em;
+  height: 3em;
 }
 
-#paglist .pag *{
+.viewer .pag *{
   width: 100%;
 }
 
-#paglist iframe{
+.viewer iframe{
   aspect-ratio: 16/9;
   top: 0;
   left: 0;

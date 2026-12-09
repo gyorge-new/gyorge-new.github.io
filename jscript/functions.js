@@ -37,8 +37,8 @@ function animarTrocaDeTexto(elemento, termoParaApagar, novoTermo) {
 ---------------- Renderização ----------------
 */
 
-// renderização do "Descubra mais sobre mim"
-function renderDiscover(parentDiv, discoverARRAY) {
+// renderização dos viewer
+function renderViewer(parentDiv, discoverARRAY) {
     for (let index = 0; index < discoverARRAY.length; index++) {
         const element = discoverARRAY[index];
         const title = element["title"]

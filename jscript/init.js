@@ -10,6 +10,7 @@
 
 const progressContainer = document.getElementById("progress-container") // <div> div do progresso da música
 const gridDiscover = document.querySelector("#paglist grid")            // <grid> do diccover da página inicial
+const gridProjects = document.querySelector("#projects grid")            // <grid> do diccover da página inicial
 const progressBar = document.getElementById("progress-bar")             // <div> de progresso da música
 const ocultBtn = document.getElementById("ocultar-audio")               // <button> de ocultar audio
 const titulogygor = document.getElementById('title-mod')                // <div> reservada para a animação do titulo de boas vindas
@@ -60,11 +61,36 @@ let discoverARRAY = [
     }
 ]
 
+let projectsARRAY = [
+    {
+        title: "Circulo trigonometrico",
+        desc: "Aprenda mais sobre seno, cosseno, tangente e suas recíprocas",
+        link: "https://gyorge-new.github.io/CircleTour/",
+        color: "white",
+        id: "circulo"
+    },
+    {
+        title: "SuperFeed RSS",
+        desc: "Acompanhe todos os seus canais em um único app",
+        link: "https://github.com/gyorge-new/Super-Feed/releases",
+        color: "orange",
+        id: "feed"
+    },
+    {
+        title: "A história",
+        desc: "A história de tudo",
+        link: "./subpages/historia.html",
+        color: "orange",
+        id: "historia"
+    }
+]
+
 /*
 ----------------- INIT ----------------
 */
 
-renderDiscover(gridDiscover, discoverARRAY)
+renderViewer(gridDiscover, discoverARRAY) // Renderizar Viewer projects
+renderViewer(gridProjects, projectsARRAY) // Renderizar Viewer paglist
 
 document.getElementById("ocultar-audio").innerHTML = ICON_CIMA         
 document.getElementById("muteBtn").innerHTML = ICON_SOUND                   
