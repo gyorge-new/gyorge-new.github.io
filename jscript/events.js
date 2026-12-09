@@ -47,7 +47,7 @@ gridDiscover.addEventListener("mouseover", (event) => {
 
 gridProjects.addEventListener("mouseover", (event) => {
     const item = event.target.closest(".pag")
-    if (!item || !gridDiscover.contains(item)) return
+    if (!item || !gridProjects.contains(item)) return
     const iframeLink = item.querySelector("iframe").src
     iframeGeral.src = iframeLink
 })
@@ -64,7 +64,7 @@ gridDiscover.addEventListener("click", (event) => {
 
 gridProjects.addEventListener("click", (event) => {
     const item = event.target.closest(".pag")
-    if (!item || !gridDiscover.contains(item)) return
+    if (!item || !gridProjects.contains(item)) return
     const iframeLink = item.querySelector("iframe").src
     iframeGeral.src = iframeLink
     iframe.addEventListener("load", () => {

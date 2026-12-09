@@ -72,16 +72,9 @@ let projectsARRAY = [
     {
         title: "SuperFeed RSS",
         desc: "Acompanhe todos os seus canais em um único app",
-        link: "https://github.com/gyorge-new/Super-Feed/releases",
+        link: "https://gyorge-new.github.io/Super-Feed/",
         color: "orange",
         id: "feed"
-    },
-    {
-        title: "A história",
-        desc: "A história de tudo",
-        link: "./subpages/historia.html",
-        color: "orange",
-        id: "historia"
     }
 ]
 
