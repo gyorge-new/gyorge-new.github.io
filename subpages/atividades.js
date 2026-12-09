@@ -11,7 +11,7 @@ const titulos = [ // Titulos de cada atividade
     "Slides Esquecidos"
 ]
 const descricoes = [ // Descrição de cada atividade
-    "Materia onde supostamente o Grande ***** ***** ensina HTML e Java Script. Aqui está todos os Layouts que fiz durante tais aulas",
+    "Aqui está todos os Layouts que fiz durante a escola",
     "Diversos slides que fui fazendo durante os anos para ganhar nota em alguma materia",
     "Slides que me avisaram que eu tinha, porque eu não lembrava"
 ]
